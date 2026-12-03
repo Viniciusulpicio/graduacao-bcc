@@ -1,0 +1,29 @@
+{
+    "name": "aula/assistencia_tecnica",
+    "description": "Projeto final POO - assistencia_tecnica", 
+    "type": "project",
+    "authors": [
+        {
+            "name": "Vinicius Sulpicio",
+            "email": "viniciusulpicio@gmail.com"
+        }
+    ],
+    "require": {
+        "php": "^8.5",
+        "ext-pdo": "*",
+        "ext-pdo_sqlite": "*",
+        "ext-readline": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Assistencia\\": "src/"
+        }
+    },
+    "scripts": {
+        "start": "@php index.php",
+        "demo": "@php exemplos/01-dominio.php",
+        "test": "@php verificacoes.php"
+    },
+
+    "license": "proprietary"
+}

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<project source="2.7.1" version="1.0">
+  <lib desc="#Wiring" name="0"><tool name="Pin"><a name="tristate" val="false"/></tool><tool name="Clock"/><tool name="Constant"><a name="value" val="0x1"/></tool></lib>
+  <lib desc="#Gates" name="1"/>
+  <lib desc="#Memory" name="4"/>
+  <lib desc="#I/O" name="5"/>
+  <lib desc="#Base" name="6"><tool name="Text Tool"><a name="text" val=""/><a name="font" val="SansSerif plain 12"/><a name="halign" val="center"/><a name="valign" val="base"/></tool></lib>
+  <main name="main"/>
+  <options><a name="gateUndefined" val="ignore"/><a name="simlimit" val="1000"/><a name="simrand" val="0"/></options>
+  <mappings>
+    <tool lib="6" map="Button2" name="Menu Tool"/>
+    <tool lib="6" map="Button3" name="Menu Tool"/>
+    <tool lib="6" map="Ctrl Button1" name="Menu Tool"/>
+  </mappings>
+  <toolbar>
+    <tool lib="6" name="Poke Tool"/>
+    <tool lib="6" name="Edit Tool"/>
+    <tool lib="6" name="Text Tool"><a name="text" val=""/><a name="font" val="SansSerif plain 12"/><a name="halign" val="center"/><a name="valign" val="base"/></tool>
+    <sep/>
+    <tool lib="0" name="Pin"><a name="tristate" val="false"/></tool>
+    <tool lib="0" name="Pin"><a name="facing" val="west"/><a name="output" val="true"/></tool>
+    <tool lib="1" name="NOT Gate"/>
+    <tool lib="1" name="AND Gate"/>
+    <tool lib="1" name="OR Gate"/>
+  </toolbar>
+  <circuit name="main">
+    <a name="circuit" val="main"/>
+    <comp lib="6" loc="(480,30)" name="Text"><a name="text" val="UNIVERSIDADE DE MARÍLIA - UNIMAR | CIÊNCIA DA COMPUTAÇÃO"/></comp> <comp lib="6" loc="(480,55)" name="Text"><a name="text" val="TEMA 3: GERADOR DE PARIDADE 4 BITS COM REGISTRADOR D-FF"/></comp> <comp lib="6" loc="(480,80)" name="Text"><a name="text" val="Aluno: Victor Hugo Oliveira | RA: 2220279 | Prof. Cesar Giacomini Penteado"/></comp> <comp lib="0" loc="(60,140)" name="Clock"><a name="label" val="CLK"/></comp> <comp lib="0" loc="(60,520)" name="Pin"><a name="tristate" val="false"/><a name="label" val="SELECAO_IMPAR(1)_PAR(0)"/></comp> <comp lib="0" loc="(60,220)" name="Pin"><a name="tristate" val="false"/><a name="label" val="DADO_0"/></comp> <comp lib="4" loc="(240,200)" name="D Flip-Flop"/> <comp lib="5" loc="(300,180)" name="LED"><a name="label" val="Q0"/></comp> <comp lib="0" loc="(60,300)" name="Pin"><a name="tristate" val="false"/><a name="label" val="DADO_1"/></comp> <comp lib="4" loc="(240,280)" name="D Flip-Flop"/> <comp lib="5" loc="(300,260)" name="LED"><a name="label" val="Q1"/></comp> <comp lib="0" loc="(60,380)" name="Pin"><a name="tristate" val="false"/><a name="label" val="DADO_2"/></comp> <comp lib="4" loc="(240,360)" name="D Flip-Flop"/> <comp lib="5" loc="(300,340)" name="LED"><a name="label" val="Q2"/></comp> <comp lib="0" loc="(60,460)" name="Pin"><a name="tristate" val="false"/><a name="label" val="DADO_3"/></comp> <comp lib="4" loc="(240,440)" name="D Flip-Flop"/> <comp lib="5" loc="(300,420)" name="LED"><a name="label" val="Q3"/></comp> <comp lib="1" loc="(440,240)" name="XOR Gate"><a name="size" val="30"/><a name="inputs" val="2"/></comp> <comp lib="1" loc="(440,400)" name="XOR Gate"><a name="size" val="30"/><a name="inputs" val="2"/></comp> <comp lib="1" loc="(540,320)" name="XOR Gate"><a name="size" val="30"/><a name="inputs" val="2"/></comp> <comp lib="1" loc="(640,330)" name="XOR Gate"><a name="size" val="30"/><a name="inputs" val="2"/></comp> <comp lib="0" loc="(720,330)" name="Pin"><a name="facing" val="west"/><a name="output" val="true"/><a name="label" val="BIT_PARIDADE_P"/></comp> <comp lib="5" loc="(760,330)" name="LED"><a name="color" val="#00f000"/><a name="label" val="LED_PARIDADE"/></comp>
+    <wire from="(60,140)" to="(180,140)"/><wire from="(180,140)" to="(180,440)"/> <wire from="(60,220)" to="(200,220)"/> <wire from="(180,200)" to="(200,200)"/> <wire from="(240,200)" to="(300,200)"/> <wire from="(300,200)" to="(300,180)"/> <wire from="(60,300)" to="(200,300)"/> <wire from="(180,280)" to="(200,280)"/> <wire from="(240,280)" to="(300,280)"/> <wire from="(300,280)" to="(300,260)"/> <wire from="(60,380)" to="(200,380)"/> <wire from="(180,360)" to="(200,360)"/> <wire from="(240,360)" to="(300,360)"/> <wire from="(300,360)" to="(300,340)"/> <wire from="(60,460)" to="(200,460)"/> <wire from="(180,440)" to="(200,440)"/> <wire from="(240,440)" to="(300,440)"/> <wire from="(300,440)" to="(300,420)"/> <wire from="(300,200)" to="(390,200)"/><wire from="(390,200)" to="(390,230)"/><wire from="(390,230)" to="(410,230)"/> <wire from="(300,280)" to="(390,280)"/><wire from="(390,280)" to="(390,250)"/><wire from="(390,250)" to="(410,250)"/> <wire from="(300,360)" to="(390,360)"/><wire from="(390,360)" to="(390,390)"/><wire from="(390,390)" to="(410,390)"/> <wire from="(300,440)" to="(390,440)"/><wire from="(390,440)" to="(390,410)"/><wire from="(390,410)" to="(410,410)"/> <wire from="(440,240)" to="(490,240)"/><wire from="(490,240)" to="(490,310)"/><wire from="(490,310)" to="(510,310)"/> <wire from="(440,400)" to="(490,400)"/><wire from="(490,400)" to="(490,330)"/><wire from="(490,330)" to="(510,330)"/> <wire from="(540,320)" to="(610,320)"/> <wire from="(60,520)" to="(580,520)"/><wire from="(580,520)" to="(580,340)"/><wire from="(580,340)" to="(610,340)"/> <wire from="(640,330)" to="(720,330)"/><wire from="(720,330)" to="(760,330)"/>
+  </circuit>
+</project>

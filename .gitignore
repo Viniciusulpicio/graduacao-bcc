@@ -1,0 +1,28 @@
+# Videos e binarios pesados
+*.mp4
+*.mkv
+*.avi
+
+# Compiladores C / C++
+*.o
+*.out
+*.exe
+exercicio_arvore
+exercicio_recursividade
+tempCodeRunnerFile*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# PHP / Composer
+vendor/
+
+# IDEs e Editores
+.vscode/
+.idea/
+*.swp
+*.swo

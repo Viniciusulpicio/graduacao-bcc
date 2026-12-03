@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<project source="2.7.1" version="1.0">
+  This file is intended to be loaded by Logisim (http://www.cburch.com/logisim/).
+
+  <lib desc="#Wiring" name="0"/>
+  <lib desc="#Gates" name="1"/>
+  <lib desc="#Plexers" name="2"/>
+  <lib desc="#Arithmetic" name="3"/>
+  <lib desc="#Memory" name="4"/>
+  <lib desc="#I/O" name="5"/>
+  <lib desc="#Base" name="6">
+    <tool name="Text Tool">
+      <a name="text" val=""/>
+      <a name="font" val="SansSerif plain 12"/>
+      <a name="halign" val="center"/>
+      <a name="valign" val="base"/>
+    </tool>
+  </lib>
+  <main name="main"/>
+  <options>
+    <a name="gateUndefined" val="ignore"/>
+    <a name="simlimit" val="1000"/>
+    <a name="simrand" val="0"/>
+  </options>
+  <mappings>
+    <tool lib="6" map="Button2" name="Menu Tool"/>
+    <tool lib="6" map="Button3" name="Menu Tool"/>
+    <tool lib="6" map="Ctrl Button1" name="Menu Tool"/>
+  </mappings>
+  <toolbar>
+    <tool lib="6" name="Poke Tool"/>
+    <tool lib="6" name="Edit Tool"/>
+    <tool lib="6" name="Text Tool">
+      <a name="text" val=""/>
+      <a name="font" val="SansSerif plain 12"/>
+      <a name="halign" val="center"/>
+      <a name="valign" val="base"/>
+    </tool>
+    <sep/>
+    <tool lib="0" name="Pin">
+      <a name="tristate" val="false"/>
+    </tool>
+    <tool lib="0" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+      <a name="labelloc" val="east"/>
+    </tool>
+    <tool lib="1" name="NOT Gate"/>
+    <tool lib="1" name="AND Gate"/>
+    <tool lib="1" name="OR Gate"/>
+  </toolbar>
+  <circuit name="main">
+    <a name="circuit" val="main"/>
+    <a name="clabel" val=""/>
+    <a name="clabelup" val="west"/>
+    <a name="clabelfont" val="SansSerif plain 12"/>
+    <wire from="(180,50)" to="(220,50)"/>
+    <wire from="(220,50)" to="(220,90)"/>
+    <wire from="(220,90)" to="(260,90)"/>
+    <wire from="(180,110)" to="(260,110)"/>
+    <wire from="(300,90)" to="(330,90)"/>
+    <wire from="(330,60)" to="(330,90)"/>
+    <wire from="(330,60)" to="(350,60)"/>
+    <wire from="(220,90)" to="(220,160)"/>
+    <wire from="(220,160)" to="(260,160)"/>
+    <wire from="(180,180)" to="(260,180)"/>
+    <wire from="(300,160)" to="(350,160)"/>
+    <wire from="(220,160)" to="(220,230)"/>
+    <wire from="(220,230)" to="(260,230)"/>
+    <wire from="(180,250)" to="(260,250)"/>
+    <wire from="(300,230)" to="(350,230)"/>
+    <wire from="(220,230)" to="(220,300)"/>
+    <wire from="(220,300)" to="(260,300)"/>
+    <wire from="(180,320)" to="(260,320)"/>
+    <wire from="(300,300)" to="(350,300)"/>
+    <wire from="(220,300)" to="(220,370)"/>
+    <wire from="(220,370)" to="(260,370)"/>
+    <wire from="(180,390)" to="(260,390)"/>
+    <wire from="(300,370)" to="(350,370)"/>
+    <wire from="(220,370)" to="(220,440)"/>
+    <wire from="(220,440)" to="(260,440)"/>
+    <wire from="(180,460)" to="(260,460)"/>
+    <wire from="(300,440)" to="(350,440)"/>
+    <wire from="(220,440)" to="(220,510)"/>
+    <wire from="(220,510)" to="(260,510)"/>
+    <wire from="(180,530)" to="(260,530)"/>
+    <wire from="(300,510)" to="(350,510)"/>
+    <wire from="(220,510)" to="(220,580)"/>
+    <wire from="(220,580)" to="(260,580)"/>
+    <wire from="(180,600)" to="(260,600)"/>
+    <wire from="(300,580)" to="(350,580)"/>
+    <wire from="(330,90)" to="(420,90)"/>
+    <wire from="(420,90)" to="(480,90)"/>
+    <wire from="(450,130)" to="(480,130)"/>
+    <wire from="(540,110)" to="(600,110)"/>
+    <wire from="(600,80)" to="(600,110)"/>
+    <wire from="(600,80)" to="(640,80)"/>
+    <wire from="(600,110)" to="(640,110)"/>
+    <wire from="(420,90)" to="(420,190)"/>
+    <wire from="(420,190)" to="(480,190)"/>
+    <wire from="(450,230)" to="(480,230)"/>
+    <wire from="(540,210)" to="(600,210)"/>
+    <wire from="(600,210)" to="(600,240)"/>
+    <wire from="(600,210)" to="(640,210)"/>
+    <wire from="(600,240)" to="(640,240)"/>
+    <comp lib="6" loc="(520,18)" name="Text">
+      <a name="text" val="UNIVERSIDADE DE MARÍLIA - UNIMAR | CIÊNCIA DA COMPUTAÇÃO"/>
+    </comp>
+    <comp lib="6" loc="(520,34)" name="Text">
+      <a name="text" val="TEMA 10: DETETOR DE PARES E ÍMPARES DE 8 BITS (COM FLIP-FLOPS D E PORTAS XOR)"/>
+    </comp>
+    <comp lib="6" loc="(520,50)" name="Text">
+      <a name="text" val="Aluno: Danilo Henrique Dezani | RA: 2195181 | Prof. Cesar Giacomini Penteado"/>
+    </comp>
+    <comp lib="0" loc="(180,50)" name="Clock">
+      <a name="label" val="CLK"/>
+    </comp>
+    <comp lib="0" loc="(180,110)" name="Pin">
+      <a name="tristate" val="false"/>
+      <a name="label" val="N0_(LSB_vale_1)"/>
+    </comp>
+    <comp lib="4" loc="(300,90)" name="D Flip-Flop">
+      <a name="trigger" val="low"/>
+      <a name="trigger" val="low"/>
+      <a name="label" val="FF0"/>
+    </comp>
+    <comp lib="5" loc="(350,60)" name="LED">
+      <a name="labelloc" val="east"/>
+      <a name="label" val="Q0_(LSB)"/>
+    </comp>
+    <comp lib="0" loc="(180,180)" name="Pin">
+      <a name="tristate" val="false"/>
+      <a name="label" val="N1_(vale_2)"/>
+    </comp>
+    <comp lib="4" loc="(300,160)" name="D Flip-Flop">
+      <a name="trigger" val="low"/>
+      <a name="trigger" val="low"/>
+      <a name="label" val="FF1"/>
+    </comp>
+    <comp lib="5" loc="(350,160)" name="LED">
+      <a name="labelloc" val="east"/>
+      <a name="label" val="Q1"/>
+    </comp>
+    <comp lib="0" loc="(180,250)" name="Pin">
+      <a name="tristate" val="false"/>
+      <a name="label" val="N2_(vale_4)"/>
+    </comp>
+    <comp lib="4" loc="(300,230)" name="D Flip-Flop">
+      <a name="trigger" val="low"/>
+      <a name="trigger" val="low"/>
+      <a name="label" val="FF2"/>
+    </comp>
+    <comp lib="5" loc="(350,230)" name="LED">
+      <a name="labelloc" val="east"/>
+      <a name="label" val="Q2"/>
+    </comp>
+    <comp lib="0" loc="(180,320)" name="Pin">
+      <a name="tristate" val="false"/>
+      <a name="label" val="N3_(vale_8)"/>
+    </comp>
+    <comp lib="4" loc="(300,300)" name="D Flip-Flop">
+      <a name="trigger" val="low"/>
+      <a name="trigger" val="low"/>
+      <a name="label" val="FF3"/>
+    </comp>
+    <comp lib="5" loc="(350,300)" name="LED">
+      <a name="labelloc" val="east"/>
+      <a name="label" val="Q3"/>
+    </comp>
+    <comp lib="0" loc="(180,390)" name="Pin">
+      <a name="tristate" val="false"/>
+      <a name="label" val="N4_(vale_16)"/>
+    </comp>
+    <comp lib="4" loc="(300,370)" name="D Flip-Flop">
+      <a name="trigger" val="low"/>
+      <a name="trigger" val="low"/>
+      <a name="label" val="FF4"/>
+    </comp>
+    <comp lib="5" loc="(350,370)" name="LED">
+      <a name="labelloc" val="east"/>
+      <a name="label" val="Q4"/>
+    </comp>
+    <comp lib="0" loc="(180,460)" name="Pin">
+      <a name="tristate" val="false"/>
+      <a name="label" val="N5_(vale_32)"/>
+    </comp>
+    <comp lib="4" loc="(300,440)" name="D Flip-Flop">
+      <a name="trigger" val="low"/>
+      <a name="trigger" val="low"/>
+      <a name="label" val="FF5"/>
+    </comp>
+    <comp lib="5" loc="(350,440)" name="LED">
+      <a name="labelloc" val="east"/>
+      <a name="label" val="Q5"/>
+    </comp>
+    <comp lib="0" loc="(180,530)" name="Pin">
+      <a name="tristate" val="false"/>
+      <a name="label" val="N6_(vale_64)"/>
+    </comp>
+    <comp lib="4" loc="(300,510)" name="D Flip-Flop">
+      <a name="trigger" val="low"/>
+      <a name="trigger" val="low"/>
+      <a name="label" val="FF6"/>
+    </comp>
+    <comp lib="5" loc="(350,510)" name="LED">
+      <a name="labelloc" val="east"/>
+      <a name="label" val="Q6"/>
+    </comp>
+    <comp lib="0" loc="(180,600)" name="Pin">
+      <a name="tristate" val="false"/>
+      <a name="label" val="N7_(vale_128)"/>
+    </comp>
+    <comp lib="4" loc="(300,580)" name="D Flip-Flop">
+      <a name="trigger" val="low"/>
+      <a name="trigger" val="low"/>
+      <a name="label" val="FF7"/>
+    </comp>
+    <comp lib="5" loc="(350,580)" name="LED">
+      <a name="labelloc" val="east"/>
+      <a name="label" val="Q7"/>
+    </comp>
+    <comp lib="0" loc="(450,130)" name="Constant">
+      <a name="value" val="0x0"/>
+    </comp>
+    <comp lib="1" loc="(540,110)" name="XOR Gate">
+      <a name="inputs" val="2"/>
+    </comp>
+    <comp lib="5" loc="(640,80)" name="LED">
+      <a name="labelloc" val="east"/>
+      <a name="label" val="LED_IMPAR"/>
+    </comp>
+    <comp lib="0" loc="(640,110)" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+      <a name="labelloc" val="east"/>
+      <a name="label" val="Numero_Impar"/>
+    </comp>
+    <comp lib="0" loc="(450,230)" name="Constant"/>
+    <comp lib="1" loc="(540,210)" name="XOR Gate">
+      <a name="inputs" val="2"/>
+    </comp>
+    <comp lib="0" loc="(640,210)" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+      <a name="labelloc" val="east"/>
+      <a name="label" val="Numero_Par"/>
+    </comp>
+    <comp lib="5" loc="(640,240)" name="LED">
+      <a name="labelloc" val="east"/>
+      <a name="label" val="LED_PAR"/>
+    </comp>
+  </circuit>
+</project>
